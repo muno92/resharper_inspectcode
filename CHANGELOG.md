@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.17.11](https://github.com/muno92/resharper_inspectcode/compare/1.17.10...1.17.11) - 2026-12-02
+
+- Bump minimatch from 11.0.4 to 11.0.10 by @dependabot[bot] in https://github.com/muno92/resharper_inspectcode/pull/610
+- Bump cross-spawn from 7.0.6 to 7.1.2 by @dependabot[bot] in https://github.com/muno92/resharper_inspectcode/pull/612
+
 ## [1.17.10](https://github.com/muno92/resharper_inspectcode/compare/1.17.9...1.17.10) - 2026-11-19
 
 - Update dependency prettier to v3.10.0 by @renovate[bot] in https://github.com/muno92/resharper_inspectcode/pull/607
